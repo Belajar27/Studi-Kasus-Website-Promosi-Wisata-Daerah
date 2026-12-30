@@ -1,0 +1,6 @@
+{
+  "name": "Desa Wisata Nusantara",
+  "description": "Platform promosi dan informasi Desa Wisata Nusantara dengan halaman publik bernuansa alam Indonesia serta dashboard admin terintegrasi database PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
